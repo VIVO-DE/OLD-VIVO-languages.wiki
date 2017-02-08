@@ -1,8 +1,8 @@
 ### Agenda
 Issues zu den Übersetzungsdateien und weitere Diskussionspunkte
 ### Datum und Uhrzeit
-06.02.2017
-Beginn: 15.00 Uhr
+06.02.2017,
+Beginn: 15.00 Uhr,
 Ende: 16.00 Uhr
 ### Teilnehmer
 Christian Hauschke - CH
