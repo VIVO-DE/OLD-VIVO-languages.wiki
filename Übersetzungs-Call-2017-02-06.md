@@ -13,7 +13,7 @@ Tatiana Walther - TW
 ### Diskussionspunkte
 
 | Vokabular und englischer Term | Deutscher Term | Änderungsvorschlag | Status (angenommen / revidiert / wird geprüft / wird recherchiert | Bemerkung |Zuständigkeit |
-|-----------------|----------------|--------------------|-----------------------|------------------------|
+|-----------------|----------------|--------------------|-----------------------|------------------------|---------------|
 | vivo:Exhibit | Exponat | Ausstellung | angenommen | | TW |
 | bibo:Chapter | Kapitelnummer | Kapitel | angenommen | | TW |
 | bibo:chapter | Kapitelnummer | Kapitel |revidiert | Das Label der Property bibo:chapter ist tatsächlich chapter number, daher soll die Übersetzung - Kapitelnummer bleiben.  | | 
