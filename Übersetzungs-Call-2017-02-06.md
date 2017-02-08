@@ -5,9 +5,9 @@ Issues zu den Übersetzungsdateien und weitere Diskussionspunkte
 Beginn: 15.00 Uhr,
 Ende: 16.00 Uhr
 ### Teilnehmer
-Christian Hauschke - CH
-Anna Kasprzik - AK
-Kilian Schmidtner - KS
+Christian Hauschke - CH;
+Anna Kasprzik - AK;
+Kilian Schmidtner - KS;
 Tatiana Walther - TW
 
 ### Diskussionspunkte
