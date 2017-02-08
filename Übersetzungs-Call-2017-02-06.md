@@ -12,7 +12,7 @@ Tatiana Walther - TW
 
 ### Diskussionspunkte
 
-| Vokabular und englischer Term | Deutscher Term | Änderungsvorschlag | Status (angenommen / revidiert / wird geprüft / wird recherchiert | Bemerkung |Zuständigkeit |
+| Vokabular und englischer Term | Deutscher Term | Änderungsvorschlag | Status (angenommen / revidiert / wird geprüft / wird recherchiert) | Bemerkung | Zuständigkeit |
 |-----------------|----------------|--------------------|-----------------------|------------------------|---------------|
 | vivo:Exhibit | Exponat | Ausstellung | angenommen | | TW |
 | bibo:Chapter | Kapitelnummer | Kapitel | angenommen | | TW |
@@ -29,5 +29,5 @@ Tatiana Walther - TW
 | bibo:Statute | Statut | Gesetz | angenommen |  http://bibliographic-ontology.org/bibo/bibo.php#Statute -> "A bill enacted into law." | TW |
 | vivo:dateFiled | Ablagedatum | Anmeldedatum | angenommen | bezieht sich explizit auf Anmeldedatum von Patenten, wurde von dem Fachreferenten für Patente bestätigt | TW | 
 
-Ebenfalls diskutiert wurde die einheitliche Bezeichnung für Koautoren. Konsens Lösung vorerst - KoautorIn, KoautorInnen, KoautorInnen-Netzwerk.
+Ebenfalls wurde die einheitliche Bezeichnung für Koautoren diskutiert. Konsens-Lösung vorerst: KoautorIn, KoautorInnen, KoautorInnen-Netzwerk.
 
