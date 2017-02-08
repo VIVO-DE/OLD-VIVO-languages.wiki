@@ -1,0 +1,34 @@
+### Agenda
+Issues zu den Übersetzungsdateien und weitere Diskussionspunkte
+### Datum und Uhrzeit
+06.02.2017
+Beginn: 15.00 Uhr
+Ende: 16.00 Uhr
+### Teilnehmer
+Christian Hauschke - CH
+Anna Kasprzik - AK
+Kilian Schmidtner - KS
+Tatiana Walther - TW
+
+### Diskussionspunkte
+
+| Vokabular und englischer Term | Deutscher Term | Änderungsvorschlag | Status (angenommen / revidiert / wird geprüft / wird recherchiert | Bemerkung |Zuständigkeit |
+|-----------------|----------------|--------------------|-----------------------|------------------------|
+| vivo:Exhibit | Exponat | Ausstellung | angenommen | | TW |
+| bibo:Chapter | Kapitelnummer | Kapitel | angenommen | | TW |
+| bibo:chapter | Kapitelnummer | Kapitel |revidiert | Das Label der Property bibo:chapter ist tatsächlich chapter number, daher soll die Übersetzung - Kapitelnummer bleiben.  | | 
+| bibo:CollectedDocument  | Erfasstes Dokument  | ? | wird recherchiert | noch unklar | CH |
+| vivo:Dataset | Datensatz | Datensatz | wird geprüft | | TW |
+| obo:DataItem | Datensatz | Datensatz | wird geprüft | | TW |
+| vivo:School  | Schule | School (us) | angenommen | | TW |
+| vivo:Division | Abteilung | ? | wird recherchiert | noch unklar | TW und CH |
+| vivo:Department  | Abteilung | ? | wird recherchiert | noch unklar | TW und CH |
+| vivo:Laboratory | Labor | ? | wird recherchiert | noch unklar | TW und CH |
+| vivo:relatedBy | Grund der Verwandschaft | Bezug zu | angenommen | | TW |
+| Organization within (faux property von obo:partOf) | interne Organisation | Teil von | angenommen | muss noch geprüft werden; möglicherweise in der neuen Übersetzungsversion bereits überarbeitet | TW |
+| bibo:Statute | Statut | Gesetz | angenommen |  http://bibliographic-ontology.org/bibo/bibo.php#Statute -> "A bill enacted into law." | TW |
+| vivo:dateFiled | Ablagedatum | Anmeldedatum | angenommen | bezieht sich explizit auf Anmeldedatum von Patenten, wurde von dem Fachreferenten für Patente bestätigt | TW | 
+
+Ebenfalls diskutiert wurde die Einheitliche Bezeichnung für Koautoren in VIVO.
+Konsens Lösung vorerst - KoautorIn, KoautorInnen, KoautorInnen-Netzwerk.
+
