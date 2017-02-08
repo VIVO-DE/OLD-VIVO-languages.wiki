@@ -29,6 +29,5 @@ Tatiana Walther - TW
 | bibo:Statute | Statut | Gesetz | angenommen |  http://bibliographic-ontology.org/bibo/bibo.php#Statute -> "A bill enacted into law." | TW |
 | vivo:dateFiled | Ablagedatum | Anmeldedatum | angenommen | bezieht sich explizit auf Anmeldedatum von Patenten, wurde von dem Fachreferenten für Patente bestätigt | TW | 
 
-Ebenfalls diskutiert wurde die Einheitliche Bezeichnung für Koautoren in VIVO.
-Konsens Lösung vorerst - KoautorIn, KoautorInnen, KoautorInnen-Netzwerk.
+Ebenfalls diskutiert wurde die einheitliche Bezeichnung für Koautoren. Konsens Lösung vorerst - KoautorIn, KoautorInnen, KoautorInnen-Netzwerk.
 
