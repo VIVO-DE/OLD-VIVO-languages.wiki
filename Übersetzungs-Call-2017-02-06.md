@@ -21,8 +21,8 @@ Tatiana Walther - TW
 | vivo:Dataset | Datensatz | Datensatz | wird geprüft | | TW |
 | obo:DataItem | Datensatz | Datensatz | wird geprüft | | TW |
 | vivo:School  | Schule | School (us) | angenommen | | TW |
-| vivo:Division | Abteilung | ? | wird recherchiert | noch unklar | TW und CH |
-| vivo:Department  | Abteilung | ? | wird recherchiert | noch unklar | TW und CH |
+| vivo:Division | Abteilung | ? | wird recherchiert | noch unklar | KS |
+| vivo:Department  | Abteilung | ? | wird recherchiert | noch unklar | KS |
 | vivo:Laboratory | Labor | ? | wird recherchiert | noch unklar | TW und CH |
 | vivo:relatedBy | Grund der Verwandschaft | Bezug zu | angenommen | | TW |
 | Organization within (faux property von obo:partOf) | interne Organisation | Teil von | angenommen | muss noch geprüft werden; möglicherweise in der neuen Übersetzungsversion bereits überarbeitet | TW |
