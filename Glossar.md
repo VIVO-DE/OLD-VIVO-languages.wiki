@@ -2,6 +2,8 @@ In diesem Wiki wird die Entstehung und der Status Quo der deutschsprachigen VIVO
 
 | Englischer Term  | Deutscher Term | Dokumentation |
 | ------------- | ------------- | ------------- |
+| department | Abteilung | Teil einer Organisation, Unterscheidung von division/Bereich sowohl im Englischen als auch im Deutschen nicht eindeutig möglich, vgl. [Ontologie-Call vom 27.02.2017](https://github.com/VIVO-DE/vivo-de-ontology-extension/wiki/Ontologie-Call-2017-02-27).  |
+| divison | Bereich  | Teil einer Organisation, Unterscheidung von department/Abteilung sowohl im Englischen als auch im Deutschen nicht eindeutig möglich, vgl. [Ontologie-Call vom 27.02.2017](https://github.com/VIVO-DE/vivo-de-ontology-extension/wiki/Ontologie-Call-2017-02-27).  |
 | faculty  | Lehrkörper  | Faculty bezeichnet die Gesamtheit der Lehrenden. Eine Fakultät an einer deutschen Universität ist eine Organisationseinheit zur thematischen Gliederung von Lehrstühlen.  |
 | professor   | Lehrer  | Professor im Deutschen meint i.d.R. den Inhaber eines Lehrstuhls  |
 | exhibit     | Ausstellung | Gemäß der Definition in VIVO bezeichnet Exhibit nicht nur einen einzelnen Exponat, sondern auch eine Kollektion der ausgestellten Stücke. Darüber hinaus ist die Klasse der Gruppe Event zugeordnet. |
