@@ -18,7 +18,7 @@ Tatiana Walther - TW
 | bibo:Chapter | Kapitelnummer | Kapitel | angenommen | | TW |
 | bibo:chapter | Kapitelnummer | Kapitel |revidiert | Das Label der Property bibo:chapter ist tatsächlich chapter number, daher soll die Übersetzung - Kapitelnummer bleiben.  | | 
 | bibo:CollectedDocument  | Erfasstes Dokument  | ? | wird recherchiert | nach der Definition "Work consisting of collections of previously published works", hat als Unterklassen vivo:Database, bibo:EditedBook und bibo:Issue | CH |
-| vivo:Dataset | Datensatz | Datensatz | wird geprüft |[Beispiel aus Scholars Duke](https://scholars.duke.edu/display/pub1059303) zeigt, dass es hier nicht nur um einen Datensatz in einem Datenformat handelt, sondern auch um eine Sammlung von verschiedenen Daten in verschiedenen Formaten | TW |
+| vivo:Dataset | Datensatz | Datensatz | wird geprüft |[Beispiel aus Scholars Duke](https://scholars.duke.edu/display/pub1059303) zeigt, dass es hier nicht nur um einen Datensatz in einem Datenformat handelt, sondern auch um eine Sammlung von verschiedenen Daten in verschiedenen Formaten; [folgenden Beispiel](http://dukespace.lib.duke.edu/dspace/handle/10161/10892)handelt es sich um eine Sammlung von Abbildungen, daher würde ich bei der Übersetzung für Datensammlung plädieren | TW |
 | obo:DataItem | Datensatz | Datensatz | wird geprüft | | TW |
 | vivo:School  | Schule | School (us) | angenommen | | TW |
 | vivo:Division | Abteilung | Bereich | angenommen | siehe [Erläuterung im Glossar](https://github.com/VIVO-DE/VIVO-languages/wiki/Glossar) | KS |
