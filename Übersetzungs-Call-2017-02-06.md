@@ -17,7 +17,7 @@ Tatiana Walther - TW
 | vivo:Exhibit | Exponat | Ausstellung | angenommen | | TW |
 | bibo:Chapter | Kapitelnummer | Kapitel | angenommen | | TW |
 | bibo:chapter | Kapitelnummer | Kapitel |revidiert | Das Label der Property bibo:chapter ist tatsächlich chapter number, daher soll die Übersetzung - Kapitelnummer bleiben.  | | 
-| bibo:CollectedDocument  | Erfasstes Dokument  | ? | wird recherchiert | noch unklar | CH |
+| bibo:CollectedDocument  | Erfasstes Dokument  | ? | wird recherchiert | nach der Definition "Work consisting of collections of previously published works", hat als Unterklassen vivo:Database, bibo:EditedBook und bibo:Issue | CH |
 | vivo:Dataset | Datensatz | Datensatz | wird geprüft | | TW |
 | obo:DataItem | Datensatz | Datensatz | wird geprüft | | TW |
 | vivo:School  | Schule | School (us) | angenommen | | TW |
